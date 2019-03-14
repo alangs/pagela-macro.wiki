@@ -8,3 +8,8 @@ Templates: *.vm
 ** Can be selected via #
 * Classes can be used multiple times
 ** Can be selected via .
+
+## Confluence
+
+* Ajax calls need a token, thus the following is required in the Velocity template `#requireResource("confluence.web.resources:safe-ajax")` 
+  * https://developer.atlassian.com/server/confluence/form-token-handling/
