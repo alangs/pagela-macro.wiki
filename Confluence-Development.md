@@ -7,7 +7,7 @@ Templates: *.vm
 * Ids of HTML entities are unqiue and may only appear once (important when a form can appear multiple times in case of pagela)
   * Can be selected via #
 * Classes can be used multiple times
-  ** Can be selected via .
+  * Can be selected via .
 
 ## Confluence
 
