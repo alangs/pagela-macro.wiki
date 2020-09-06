@@ -1,1 +1,1 @@
-TBD
+Please see the [LICENSE](https://github.com/alangs/pagela-macro/blob/master/LICENSE) for details.
