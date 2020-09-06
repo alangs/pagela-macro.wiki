@@ -4,4 +4,4 @@ The app gathers no information about you/users. We collect name and email inform
 
 # Data Storage
 
-All the data collected and stored by server/data center apps reside in the customer's Confluence database.
+All the data collected and stored by server/data center apps reside in the customer's Confluence database. The app does not store or transmit any personal information.
