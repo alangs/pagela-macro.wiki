@@ -1,6 +1,6 @@
 # Overview
 
-The app gathers no information about you/users. We collect name and email information of those who communicate with us via email or try/buy our apps (this information is collected by Atlassian and accessible by app vendors) in order to send updates about our apps. You can unsubscribe in these emails so that you will not receive update information about our apps.
+The app gathers no information about you or the users of the app. I collect name and email information of those who communicate with me via email or install the app (this information is collected by Atlassian and accessible by app vendors) in order to send updates about the app. You can unsubscribe in these emails so that you will not receive update information about the app.
 
 # Data Storage
 
